@@ -14,3 +14,8 @@ cat /output/entry.txt
 ```
 
 Set `MAKEFUN_OUTPUT_DIR` to write `entry.txt` somewhere else. Standard library only, no dependencies.
+
+Before writing, `guard_the_cookie_tin` checks that the excuse is non-empty,
+stays on one line, and fits the 120-character limit for this bounty.
+If any crumb spills past that rim, the script raises a clear `ValueError`
+instead of quietly saving an entry that would be disqualified.
